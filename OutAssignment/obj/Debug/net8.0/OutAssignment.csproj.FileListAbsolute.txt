@@ -40,3 +40,4 @@ C:\Users\Priya Koma\source\repos\Assignments_C#\OutAssignment\obj\Debug\net8.0\r
 C:\Users\Priya Koma\source\repos\Assignments_C#\OutAssignment\obj\Debug\net8.0\OutAssignment.pdb
 C:\Users\Priya Koma\source\repos\Assignments_C#\OutAssignment\obj\Debug\net8.0\OutAssignment.genruntimeconfig.cache
 C:\Users\Priya Koma\source\repos\Assignments_C#\OutAssignment\obj\Debug\net8.0\ref\OutAssignment.dll
+C:\Users\Priya Koma\source\repos\Assignments_C#\OutAssignment\obj\Debug\net8.0\OutAssignment.sourcelink.json
